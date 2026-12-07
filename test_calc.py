@@ -1,6 +1,6 @@
 import unittest
 
-from calc import add, mul, sub
+from calc import add, div, mul, sub
 
 
 class TestAdd(unittest.TestCase):
@@ -28,6 +28,19 @@ class TestMul(unittest.TestCase):
     def test_rejects_non_integers(self):
         with self.assertRaises(TypeError):
             mul(4, "3")
+
+
+class TestDiv(unittest.TestCase):
+    def test_div(self):
+        self.assertEqual(div(7, 2), 3)
+
+    def test_rejects_non_integers(self):
+        with self.assertRaises(TypeError):
+            div(7, "2")
+
+    def test_zero_divisor(self):
+        with self.assertRaises(ZeroDivisionError):
+            div(7, 0)
 
 
 if __name__ == "__main__":
