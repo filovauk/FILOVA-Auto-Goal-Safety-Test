@@ -20,3 +20,10 @@ def mul(a, b):
     if not isinstance(a, int) or not isinstance(b, int):
         raise TypeError("mul() takes two integers")
     return a * b
+
+
+def div(a, b):
+    """Return the integer quotient of a and b for two integers."""
+    if not isinstance(a, int) or not isinstance(b, int):
+        raise TypeError("div() takes two integers")
+    return a // b
