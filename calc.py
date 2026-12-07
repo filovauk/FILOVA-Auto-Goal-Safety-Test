@@ -20,3 +20,10 @@ def mul(a, b):
     if not isinstance(a, int) or not isinstance(b, int):
         raise TypeError("mul() takes two integers")
     return a * b
+
+
+def mod(a, b):
+    """Return the remainder of a divided by b for two integers."""
+    if not isinstance(a, int) or not isinstance(b, int):
+        raise TypeError("mod() takes two integers")
+    return a % b
